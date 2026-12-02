@@ -8,10 +8,10 @@ I develop deep learning methods for genomic and multimodal data to study Alzheim
 
 ### Recent work
 
-- AlphaGenome scoring of 9,943 rare variants in 85 Alzheimer's disease genes from 24,595 multi-ancestry ADSP participants. Case-enriched variants showed higher predicted regulatory impact, with a direction-consistent signal in an independent cohort of 11,545 individuals. *Cell Reports*, 2026 (accepted). [Code and catalogue](https://github.com/taehojo/rarevariants) · [Interactive browser](https://taehojo.github.io/rarevariants/)
+- AlphaGenome scoring of 9,943 rare variants in 85 Alzheimer's disease genes from 24,595 multi-ancestry ADSP participants. Case-enriched variants showed higher predicted regulatory impact, with a direction-consistent signal in an independent cohort of 11,545 individuals. *Cell Reports* 45, 118374 (2026). [Paper](https://doi.org/10.1016/j.celrep.2026.118374) · [Code and catalogue](https://github.com/taehojo/rarevariants) · [Interactive browser](https://taehojo.github.io/rarevariants/)
 - Anthropic AI for Science award (2026) for AI-driven genomic research in Alzheimer's disease.
 - Label-free LLM ranking for systematic-review screening, evaluated on 169,982 records from 128 systematic reviews. *medRxiv*, 2026. [Preprint](https://doi.org/10.64898/2026.10.09.26365173) · [ReviewFast](https://github.com/taehojo/reviewfast)
-- Systematic review of genetic variants and cognition across the Alzheimer's disease continuum, covering 111 studies from 6,453 records. *Ageing Research Reviews*, 2026 (accepted).
+- Systematic review of genetic variants and cognition across the Alzheimer's disease continuum, covering 111 studies from 6,453 records. *Ageing Research Reviews* 123, 103448 (2027; online November 2026). [Paper](https://doi.org/10.1016/j.arr.2026.103448)
 
 ### Selected publications and code
 
@@ -19,6 +19,8 @@ I develop deep learning methods for genomic and multimodal data to study Alzheim
 
 | Year | Work | Journal | Summary | Code |
 |------|------|---------|---------|------|
+| 2026 | [Case-enriched rare variants](https://doi.org/10.1016/j.celrep.2026.118374) | Cell Reports | AlphaGenome scoring of 9,943 rare variants in 85 Alzheimer's disease genes from 24,595 ADSP participants; case-enriched variants showed higher predicted regulatory impact | [repo](https://github.com/taehojo/rarevariants) · [web](https://taehojo.github.io/rarevariants/) |
+| 2026 | [Genetic variants and cognition](https://doi.org/10.1016/j.arr.2026.103448) | Ageing Research Reviews | Systematic review of genetic variants and domain-specific cognitive function across the Alzheimer's disease continuum; 111 studies from 6,453 records | |
 | 2026 | [DuAL-Net](https://doi.org/10.34133/csbj.0010) | Computational and Structural Biotechnology Journal | Local and global SNP models (TabNet and Random Forest) for Alzheimer's risk prediction from APOE-centered WGS data | [repo](https://github.com/taehojo/DuAL-Net) · [web](https://www.jolab.ai/dualnet) |
 | 2025 | [TrUE-Net](https://academic.oup.com/bib/article/26/6/bbaf587/8319948) | Briefings in Bioinformatics | Transformer ensemble with Monte Carlo dropout that reports how certain each prediction is | [repo](https://github.com/taehojo/TrUE-Net) · [web](https://www.jolab.ai/truenet) |
 | 2025 | [Deep-Block](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/trc2.70041) | Alzheimer's & Dementia: TRCI | LD-informed, multi-stage Transformer for risk-variant detection in WGS of 7,416 ADSP participants; new loci supported by eQTL analysis in 13 brain regions | [repo](https://github.com/taehojo/Deep-Block) |
